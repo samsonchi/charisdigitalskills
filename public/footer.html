@@ -1,0 +1,80 @@
+<!-- ═══ SHARED SITE FOOTER ═══ -->
+<footer class="relative overflow-hidden bg-primary text-on-primary border-t-4 border-secondary-container">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-gutter py-14 max-w-container-max mx-auto">
+    <!-- Brand col -->
+    <div class="space-y-4 md:col-span-1">
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="Charis Digital" class="w-10 h-10 object-contain" style="filter: brightness(10);" />
+        <span class="font-headline-lg text-white text-xl font-black tracking-tight">CHARIS DIGITAL ACADEMY</span>
+      </div>
+      <p class="text-body-sm text-primary-fixed-dim opacity-80 leading-relaxed">
+        Empowering minds through practical, industry-ready digital training. Located at FUTO Business Area, Owerri, Imo State. 
+      <div class="flex gap-4 pt-1">
+        <a class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary-container transition-all" href="#" aria-label="Website">
+          <span class="material-symbols-outlined text-[18px]">public</span>
+        </a>
+        <a class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary-container transition-all" href="https://wa.me/2348038303372" target="_blank" aria-label="WhatsApp">
+          <span class="material-symbols-outlined text-[18px]">chat</span>
+        </a>
+      </div>
+    </div>
+    <!-- Quick Links -->
+    <div>
+      <h4 class="font-bold mb-5 text-white text-sm uppercase tracking-wider">Quick Links</h4>
+      <ul class="space-y-3">
+        <li><a class="text-body-sm text-primary-fixed-dim opacity-80 hover:text-secondary-container hover:opacity-100 transition-all" href="courses.html">All Courses</a></li>
+        <li><a class="text-body-sm text-primary-fixed-dim opacity-80 hover:text-secondary-container hover:opacity-100 transition-all" href="enroll.html">Enroll Now</a></li>
+        <li><a class="text-body-sm text-primary-fixed-dim opacity-80 hover:text-secondary-container hover:opacity-100 transition-all" href="siwes.html">SIWES / IT Training</a></li>
+        <li><a class="text-body-sm text-primary-fixed-dim opacity-80 hover:text-secondary-container hover:opacity-100 transition-all" href="careers.html">Careers / Tutors</a></li>
+        <li><a class="text-body-sm text-primary-fixed-dim opacity-80 hover:text-secondary-container hover:opacity-100 transition-all" href="aboutus.html">About Us</a></li>
+        <li><a class="text-body-sm text-primary-fixed-dim opacity-80 hover:text-secondary-container hover:opacity-100 transition-all" href="privacy.html">Privacy Policy</a></li>
+        <li><a class="text-body-sm text-primary-fixed-dim opacity-80 hover:text-secondary-container hover:opacity-100 transition-all" href="terms.html">Terms of Service</a></li>
+      </ul>
+    </div>
+    <!-- Location -->
+    <div>
+      <h4 class="font-bold mb-5 text-white text-sm uppercase tracking-wider">Our Presence</h4>
+      <ul class="space-y-4">
+        <li class="flex items-start gap-2 text-body-sm text-primary-fixed-dim opacity-80">
+          <span class="material-symbols-outlined text-[18px] mt-0.5 flex-shrink-0">location_on</span>
+          Old Registrar Business Area, FUTO, Owerri, Imo State
+        </li>
+        <li class="footer-contact-item text-body-sm text-primary-fixed-dim opacity-90">
+          <span class="material-symbols-outlined footer-contact-icon text-[18px]">chat</span>
+          <div class="footer-contact-stack">
+            <span class="footer-contact-label">WhatsApp</span>
+            <a href="https://wa.me/2348038303372" target="_blank" rel="noopener noreferrer" class="footer-contact-link">08038303372</a>
+          </div>
+        </li>
+        <li class="footer-contact-item text-body-sm text-primary-fixed-dim opacity-90">
+          <span class="material-symbols-outlined footer-contact-icon text-[18px]">call</span>
+          <div class="footer-contact-stack">
+            <span class="footer-contact-label">Call</span>
+            <a href="tel:09075551739" class="footer-contact-link">09075551739</a>
+          </div>
+        </li>
+        <li class="flex items-center gap-2 text-body-sm text-primary-fixed-dim opacity-80">
+          <span class="material-symbols-outlined text-[18px] flex-shrink-0">mail</span>
+          <a href="mailto:info@charisdigitalacademy.com" class="hover:text-secondary-container transition-colors">info@charisdigitalacademy.com</a>
+        </li>
+      </ul>
+    </div>
+    <!-- Newsletter -->
+    <div>
+      <h4 class="font-bold mb-5 text-white text-sm uppercase tracking-wider">Newsletter</h4>
+      <p class="text-body-sm text-primary-fixed-dim opacity-80 mb-4">Stay updated with our latest courses, workshops and cohort announcements.</p>
+      <div class="flex rounded-lg overflow-hidden border border-white/20">
+        <input class="bg-white/10 text-white placeholder-white/50 text-sm px-3 py-2.5 w-full focus:outline-none focus:bg-white/20" placeholder="Your email address" type="email"/>
+        <button class="bg-secondary-container text-on-secondary px-4 py-2.5 flex-shrink-0 hover:opacity-90 transition-all" aria-label="Subscribe">
+          <span class="material-symbols-outlined text-[20px]">send</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-white/10 py-6 px-gutter">
+    <p class="text-body-sm text-primary-fixed-dim opacity-50 text-center">© <span id="dynamicYear">2026</span> Charis Digital Skills Academy Ltd. RC: 9552041. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+  (function(){ var d=document.getElementById('dynamicYear'); if(d) d.textContent=new Date().getFullYear(); })();
+</script>
