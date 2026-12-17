@@ -76,7 +76,7 @@ tailwind.config = {
       <a class="nav-item text-on-surface-variant text-sm font-semibold hover:text-secondary transition-colors py-1" href="courses.html#certifications">Certifications</a>
     </nav>
     <div class="flex items-center gap-3">
-      <a href="enroll.html" class="header-enroll-btn bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm active:scale-95 transition-all shadow-sm">Enroll Now</a>
+      <a href="https://forms.gle/HyoJKhL21fyKd68i6" class="header-enroll-btn bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm active:scale-95 transition-all shadow-sm">Enroll Now</a>
       <button class="md:hidden text-primary p-1" id="mobileMenuBtn"><span class="material-symbols-outlined">menu</span></button>
     </div>
   </div>
@@ -512,7 +512,7 @@ tailwind.config = {
   });
 
   // Footer
-  fetch('/footer.html?v=20260525').then(r=>r.text()).then(h=>{document.getElementById('site-footer').innerHTML=h;}).catch(()=>{});
+  fetch('/footer.html?v=20261217').then(r=>r.text()).then(h=>{document.getElementById('site-footer').innerHTML=h;}).catch(()=>{});
 
   // Pre-select course from URL
   const p = new URLSearchParams(window.location.search);

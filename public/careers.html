@@ -41,35 +41,22 @@ tailwind.config = {
 }
 </script>
 <link rel="stylesheet" href="global.css">
-<style>
-.job-card{transition:all .25s cubic-bezier(.34,1.56,.64,1)}
-.job-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,16,49,.1)}
-.job-card.selected{border-color:#ff642d;box-shadow:0 0 0 3px rgba(255,100,45,.15)}
-.app-drawer{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.4,0,.2,1)}
-.app-drawer.open{max-height:9999px}
-.skill-tag{display:inline-flex;align-items:center;gap:6px;background:#d9e2ff;color:#001031;padding:3px 10px;border-radius:100px;font-size:12px;font-weight:700}
-.skill-tag button{background:none;border:none;cursor:pointer;font-size:14px;color:#747781;line-height:1}
-.skill-tag button:hover{color:#ba1a1a}
-.filter-tab{transition:all .2s ease}
-.filter-tab.active{background:#001031;color:#fff}
-</style>
-</head>
-<body class="bg-background text-on-background font-body-base antialiased">
-
-<meta name="description" content="Join Charis Digital as a tutor or industry expert and help train the next generation of digital professionals in Owerri."/>
+<meta name="description" content="There are currently no open positions at Charis Digital Skills Academy."/>
 <meta name="keywords" content="Charis Digital careers, tutor jobs, teaching jobs Owerri, digital academy recruitment, tech tutor"/>
 <meta name="author" content="Charis Digital Skills Academy"/>
 <meta property="og:title" content="Careers | Charis Digital Skills Academy"/>
-<meta property="og:description" content="Apply for tutor and teaching opportunities at Charis Digital Skills Academy."/>
+<meta property="og:description" content="There are currently no open positions at Charis Digital Skills Academy."/>
 <meta property="og:image" content="logo.png?v=20260525"/>
 <meta property="og:type" content="website"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Careers | Charis Digital Skills Academy"/>
-<meta name="twitter:description" content="Apply for tutor and teaching opportunities at Charis Digital Skills Academy."/>
+<meta name="twitter:description" content="There are currently no open positions at Charis Digital Skills Academy."/>
 <meta name="theme-color" content="#001031"/>
 <link rel="icon" href="logo.png?v=20260525" type="image/png"/>
 <link rel="shortcut icon" href="logo.png?v=20260525" type="image/png"/>
 <link rel="apple-touch-icon" href="logo.png?v=20260525"/>
+</head>
+<body class="bg-background text-on-background font-body-base antialiased">
 <!-- HEADER -->
 <header class="fixed top-0 z-50 w-full bg-surface/90 backdrop-blur-md border-b border-outline-variant shadow-sm">
   <div class="header-row flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20">
@@ -88,7 +75,7 @@ tailwind.config = {
       <a class="nav-item text-on-surface-variant text-sm font-semibold hover:text-secondary transition-colors py-1" href="courses.html#certifications">Certifications</a>
     </nav>
     <div class="flex items-center gap-3">
-      <a href="enroll.html" class="header-enroll-btn bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm hover:opacity-90 active:scale-95 transition-all shadow-sm">Enroll Now</a>
+      <a href="https://forms.gle/HyoJKhL21fyKd68i6" class="header-enroll-btn bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm hover:opacity-90 active:scale-95 transition-all shadow-sm">Enroll Now</a>
       <button class="md:hidden text-primary p-1" id="mobileMenuBtn"><span class="material-symbols-outlined">menu</span></button>
     </div>
   </div>
@@ -102,385 +89,21 @@ tailwind.config = {
   </div>
 </header>
 
-<main class="pt-28 pb-20 px-gutter max-w-container-max mx-auto">
-
-  <!-- Hero -->
-  <div class="mb-14">
-    <div class="accent-line"></div>
-    <h1 class="font-headline-lg text-display-xl text-primary mb-4 leading-tight">Join Our<br>Teaching Team.</h1>
-    <p class="text-on-surface-variant text-body-base max-w-2xl mb-6">We're actively recruiting skilled tutors for every program we offer. Real-world expertise + passion for teaching = we want you. Click any role to apply inline.</p>
-    <div class="flex flex-wrap gap-6">
-      <div class="flex items-center gap-2 text-sm text-on-surface-variant"><span class="material-symbols-outlined text-secondary-container icon-filled text-[18px]">circle</span><strong class="text-primary">18</strong> Open Positions</div>
-      <div class="flex items-center gap-2 text-sm text-on-surface-variant"><span class="material-symbols-outlined text-secondary-container icon-filled text-[18px]">location_on</span>FUTO, Owerri (On-site + Remote)</div>
-      <div class="flex items-center gap-2 text-sm text-on-surface-variant"><span class="material-symbols-outlined text-secondary-container icon-filled text-[18px]">work</span>Part-time / Contract</div>
-    </div>
-  </div>
-
-  <!-- Filter tabs -->
-  <div class="flex gap-2 flex-wrap mb-8">
-    <button onclick="filterJobs('all',this)" class="filter-tab active px-4 py-2 rounded-full text-sm font-bold transition-all">All Roles</button>
-    <button onclick="filterJobs('dev',this)" class="filter-tab px-4 py-2 rounded-full text-sm font-bold bg-surface-container-high text-on-surface-variant transition-all">Dev &amp; IT</button>
-    <button onclick="filterJobs('design',this)" class="filter-tab px-4 py-2 rounded-full text-sm font-bold bg-surface-container-high text-on-surface-variant transition-all">Design &amp; Media</button>
-    <button onclick="filterJobs('ai',this)" class="filter-tab px-4 py-2 rounded-full text-sm font-bold bg-surface-container-high text-on-surface-variant transition-all">AI &amp; Data</button>
-    <button onclick="filterJobs('network',this)" class="filter-tab px-4 py-2 rounded-full text-sm font-bold bg-surface-container-high text-on-surface-variant transition-all">Networks &amp; Cloud</button>
-    <button onclick="filterJobs('business',this)" class="filter-tab px-4 py-2 rounded-full text-sm font-bold bg-surface-container-high text-on-surface-variant transition-all">Business &amp; PM</button>
-    <button onclick="filterJobs('cert',this)" class="filter-tab px-4 py-2 rounded-full text-sm font-bold bg-surface-container-high text-on-surface-variant transition-all">Certifications</button>
-  </div>
-
-  <!-- Job listings -->
-  <div class="space-y-4" id="jobListings"></div>
-
-  <!-- General interest CTA -->
-  <div class="mt-12 bg-primary text-white rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8">
-    <div class="flex-1">
-      <h3 class="font-headline-lg text-headline-lg mb-3">Don't see your exact role?</h3>
-      <p class="opacity-80 text-sm">We're always open to talented people passionate about digital education. Send a general application and we'll reach out when a matching role opens.</p>
-    </div>
-    <a href="mailto:careers@charisdigital.ng" class="flex-shrink-0 bg-secondary-container text-on-secondary px-8 py-4 rounded-xl font-bold hover:opacity-90 transition-all whitespace-nowrap">Send General Application</a>
-  </div>
+<main class="min-h-[75vh] pt-36 pb-20 px-6 flex flex-col items-center justify-center text-center">
+  <p class="uppercase font-bold tracking-widest text-sm text-secondary">Careers</p>
+  <h1 class="mt-5 text-4xl md:text-6xl font-headline-lg font-black tracking-tight text-primary">No openings for now</h1>
+  <p class="mt-5 text-on-surface-variant">Please check back here for future opportunities at Charis Digital Skills Academy.</p>
+  <a class="mt-8 font-bold text-primary underline underline-offset-4" href="index.html">Back to home</a>
 </main>
-
-<!-- Success Modal -->
-<div id="appSuccessModal" class="modal career-success-modal">
-  <div class="modal-content career-success-modal__content text-center max-w-md">
-    <div class="career-success-modal__icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-      <span class="material-symbols-outlined career-success-modal__icon-mark text-3xl icon-filled">check_circle</span>
-    </div>
-    <div class="modal-header career-success-modal__title text-center">Application Received!</div>
-    <p class="modal-description career-success-modal__text text-center">Thank you for applying to Charis Digital. Our HR team will review your application and reach out within <strong>5 business days</strong> via email or phone.</p>
-    <div class="modal-buttons career-success-modal__actions justify-center">
-      <button class="modal-btn career-success-modal__close" onclick="document.getElementById('appSuccessModal').classList.remove('active')">Close</button>
-      <a href="courses.html" class="modal-btn career-success-modal__courses">View Courses</a>
-    </div>
-  </div>
-</div>
-
-<!-- FAB -->
-<a href="https://wa.me/2348038303372" target="_blank" class="fab-whatsapp">
-  <span class="material-symbols-outlined icon-filled text-[22px]">chat_bubble</span>
-  <span class="fab-label">Chat with Us</span>
-</a>
-
+<!-- Footer -->
 <div id="site-footer"></div>
-
 <script>
-/* ── Job data ── */
-const JOBS = [
-  {id:'j1', cat:'dev',     icon:'desktop_windows',  iconBg:'bg-primary-fixed text-primary',         title:'Tutor — Computer Apps & Digital Literacy',          desc:'Foundational ICT · Microsoft Office · Linux basics',                              tags:['Dev & IT'],           priority:false},
-  {id:'j2', cat:'dev',     icon:'code_blocks',       iconBg:'bg-tertiary-fixed text-tertiary',        title:'Tutor — Intro to Coding & App Development',          desc:'Programming logic · Basic mobile & web code · App building',                   tags:['Dev & IT'],           priority:false},
-  {id:'j3', cat:'dev',     icon:'terminal',          iconBg:'bg-secondary-container text-white',      title:'Tutor — Full-Stack Web Dev & Freelancing',           desc:'HTML/CSS/JS · Python/PHP/MySQL · Deployment · Freelancing strategy',            tags:['Dev & IT'],           priority:true},
-  {id:'j4', cat:'design',  icon:'ads_click',         iconBg:'bg-primary text-on-primary',             title:'Tutor — Product & Mobile App Design (UI/UX)',        desc:'Figma · User research · Wireframing · Prototyping · Usability testing',         tags:['Design & Media'],     priority:false},
-  {id:'j5', cat:'ai',      icon:'auto_awesome',      iconBg:'bg-tertiary-container text-on-tertiary-container', title:'Tutor — Intro to AI Tools & Prompt Engineering', desc:'Generative AI · Prompt engineering · AI automation · Ethics',           tags:['AI & Data'],          priority:true},
-  {id:'j6', cat:'ai',      icon:'cognition',         iconBg:'bg-on-tertiary-container text-white',    title:'Tutor — Machine Learning',                           desc:'Python · Supervised/Unsupervised learning · Model building · ML projects',      tags:['AI & Data'],          priority:false},
-  {id:'j7', cat:'dev',     icon:'developer_board',   iconBg:'bg-surface-container-high text-primary', title:'Tutor — IoT & Embedded Systems',                     desc:'Arduino · NodeMCU · ESP8266 · Sensor integration · Smart automation',           tags:['Dev & IT'],           priority:false},
-  {id:'j8', cat:'design',  icon:'brush',             iconBg:'bg-tertiary-fixed text-tertiary',        title:'Tutor — AI-Enhanced Graphic Design & Branding',     desc:'CorelDRAW · Canva · AI image tools · AutoCAD · Brand visuals',                  tags:['Design & Media'],     priority:false},
-  {id:'j9', cat:'design',  icon:'campaign',          iconBg:'bg-secondary-fixed text-on-secondary-fixed', title:'Tutor — AI-Powered Digital Marketing',           desc:'SEO · Content creation · Social media · Email marketing · Paid ads',            tags:['Design & Media'],     priority:false},
-  {id:'j10',cat:'network', icon:'memory',            iconBg:'bg-surface-container-high text-on-surface', title:'Tutor — Computer Hardware, Repair & Installation', desc:'Laptop/desktop repair · Windows install · Troubleshooting · Optimisation',     tags:['Networks & Cloud'],   priority:false},
-  {id:'j11',cat:'network', icon:'hub',               iconBg:'bg-primary-fixed text-primary',          title:'Tutor — Computer Networking & Internet Routing',     desc:'IP addressing · Routing & switching · Network security · Troubleshooting',     tags:['Networks & Cloud'],   priority:false},
-  {id:'j12',cat:'network', icon:'lock_person',       iconBg:'bg-error text-white',                    title:'Tutor — Cybersecurity & Ethical Hacking',            desc:'Ethical hacking · Digital forensics · Cloud security · SOC basics · Cyber law', tags:['Networks & Cloud'],   priority:true},
-  {id:'j13',cat:'network', icon:'cloud',             iconBg:'bg-primary-container text-on-primary-container', title:'Tutor — Cloud Computing',                    desc:'AWS · Azure · Google Cloud · VMs · Deployment',                                  tags:['Networks & Cloud'],   priority:false},
-  {id:'j14',cat:'ai',      icon:'bar_chart',         iconBg:'bg-secondary-fixed text-on-secondary-fixed', title:'Tutor — Data Analysis & Digital Technology',     desc:'Advanced Excel · SQL · Data visualisation · Business analytics · Research tools',tags:['AI & Data'],         priority:false},
-  {id:'j15',cat:'business',icon:'task_alt',          iconBg:'bg-surface-container-high text-on-surface', title:'Tutor — Project Management for Tech',              desc:'Agile · Scrum · Project planning · Collaboration tools · Digital delivery',     tags:['Business & PM'],      priority:false},
-  {id:'j16',cat:'cert',    icon:'workspace_premium', iconBg:'bg-secondary-container text-white',      title:'Cert Trainer — Cloud & Infrastructure',              desc:'CompTIA A+ · AWS Cloud Practitioner · Azure AZ-900 · CCNA prep',               tags:['Certifications'],     priority:false},
-  {id:'j17',cat:'cert',    icon:'verified_user',     iconBg:'bg-error text-white',                    title:'Cert Trainer — Cybersecurity Accelerator',           desc:'ISC2 CC · CompTIA Security+ · EC-Council CEH prep',                             tags:['Certifications'],     priority:true},
-  {id:'j18',cat:'cert',    icon:'leaderboard',       iconBg:'bg-primary text-on-primary',             title:'Cert Trainer — Tech Leadership & PM',                desc:'CAPM · Certified ScrumMaster (CSM) · ITIL 4 Foundation prep',                   tags:['Certifications'],     priority:false},
-];
-
-/* ── Render all job cards ── */
-function renderJobs(jobs){
-  const container = document.getElementById('jobListings');
-  container.innerHTML = jobs.map(j => `
-    <div class="job-item" data-cat="${j.cat}" data-id="${j.id}">
-      <div class="job-card bg-white border ${j.priority?'border-secondary-container/40':'border-outline-variant'} rounded-2xl p-6 cursor-pointer select-none" onclick="toggleJob('${j.id}')">
-        <div class="flex items-start justify-between gap-4">
-          <div class="flex items-start gap-4">
-            <div class="p-3 ${j.iconBg} rounded-xl flex-shrink-0"><span class="material-symbols-outlined">${j.icon}</span></div>
-            <div>
-              <h3 class="font-headline-lg text-title-md text-primary mb-1">${j.title}</h3>
-              <p class="text-body-sm text-on-surface-variant mb-3">${j.desc}</p>
-              <div class="flex flex-wrap gap-2">
-                <span class="badge-pill bg-primary-fixed text-primary">Part-time / Contract</span>
-                <span class="badge-pill bg-surface-container-high text-on-surface-variant">On-site / Remote</span>
-                ${j.tags.map(t=>`<span class="badge-pill bg-secondary-fixed text-on-secondary-fixed">${t}</span>`).join('')}
-                ${j.priority?'<span class="badge-pill bg-secondary-container text-white">High Priority</span>':''}
-              </div>
-            </div>
-          </div>
-          <span class="material-symbols-outlined text-outline flex-shrink-0 mt-1 transition-transform duration-300" id="chev-${j.id}">expand_more</span>
-        </div>
-      </div>
-      <div class="app-drawer" id="drawer-${j.id}">
-        <div class="border border-t-0 border-outline-variant rounded-b-2xl bg-surface-container-low p-6 md:p-8">
-          <h4 class="font-headline-lg text-title-md text-primary mb-1">Apply — ${j.title}</h4>
-          <p class="text-body-sm text-on-surface-variant mb-6">Fill in all required fields. We'll review your application and get back to you within 5 business days.</p>
-          ${buildForm(j.id, j.title)}
-        </div>
-      </div>
-    </div>
-  `).join('');
-}
-
-/* ── Build application form HTML ── */
-function buildForm(jid, role){
-  return `<form id="form-${jid}" class="space-y-5" onsubmit="submitApp(event,'${jid}')">
-    <input type="hidden" name="role" value="${role}"/>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-      <div class="space-y-1.5">
-        <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Full Name *</label>
-        <input required name="fullName" type="text" placeholder="John Obi" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all"/>
-      </div>
-      <div class="space-y-1.5">
-        <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Email Address *</label>
-        <input required name="email" type="email" placeholder="john@example.com" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all"/>
-      </div>
-      <div class="space-y-1.5">
-        <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Phone / WhatsApp *</label>
-        <input required name="phone" type="tel" placeholder="0813 123 4567" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all"/>
-      </div>
-      <div class="space-y-1.5">
-        <label class="text-[11px] font-bold text-outline uppercase tracking-wider">City / Location</label>
-        <input name="location" type="text" placeholder="Owerri, Imo State" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all"/>
-      </div>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-      <div class="space-y-1.5">
-        <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Highest Qualification *</label>
-        <select required name="qualification" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all">
-          <option value="" disabled selected>Select qualification</option>
-          <option>OND / NCE</option><option>HND</option>
-          <option>B.Sc / B.Tech / B.Eng</option><option>M.Sc / MBA / M.Tech</option>
-          <option>PhD</option><option>Professional Certification only</option>
-        </select>
-      </div>
-      <div class="space-y-1.5">
-        <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Years of Experience in Field *</label>
-        <select required name="experience" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all">
-          <option value="" disabled selected>Select range</option>
-          <option>Less than 1 year</option><option>1 – 2 years</option>
-          <option>3 – 5 years</option><option>5 – 10 years</option><option>10+ years</option>
-        </select>
-      </div>
-    </div>
-
-    <div class="space-y-1.5">
-      <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Teaching / Tutoring Experience</label>
-      <select name="teachingExp" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all">
-        <option value="" disabled selected>Select one</option>
-        <option>No prior teaching experience</option>
-        <option>Informal (mentored colleagues / friends)</option>
-        <option>1 – 2 years formal teaching</option>
-        <option>3 – 5 years formal teaching</option>
-        <option>5+ years formal teaching</option>
-      </select>
-    </div>
-
-    <div class="space-y-2">
-      <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Your Key Skills *</label>
-      <p class="text-[12px] text-on-surface-variant">Type a skill and press Enter or comma to add it as a tag.</p>
-      <div id="tagBox-${jid}" class="flex flex-wrap gap-2 p-3 border border-outline-variant rounded-xl bg-white min-h-[48px] items-start"></div>
-      <input type="text" placeholder="e.g. Python, Figma, AWS…" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all"
-        onkeydown="addSkill(event,'${jid}')"/>
-      <input type="hidden" name="skills" id="skillsVal-${jid}"/>
-    </div>
-
-    <div class="space-y-1.5">
-      <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Relevant Certifications / Credentials</label>
-      <input name="certs" type="text" placeholder="e.g. AWS CCP, CompTIA A+, CCNA…" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all"/>
-    </div>
-
-    <div class="space-y-1.5">
-      <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Portfolio / LinkedIn / GitHub URL</label>
-      <input name="portfolio" type="url" placeholder="https://" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all"/>
-    </div>
-
-    <div class="space-y-1.5">
-      <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Upload CV / Resume *</label>
-      <div class="upload-zone" id="cvZone-${jid}" onclick="document.getElementById('cvFile-${jid}').click()">
-        <span class="material-symbols-outlined text-3xl text-outline mb-2 block">upload_file</span>
-        <p class="font-bold text-on-surface text-sm" id="cvLabel-${jid}">Click to upload your CV</p>
-        <p class="text-[12px] text-on-surface-variant">PDF or DOCX — max 5MB</p>
-        <input type="file" id="cvFile-${jid}" accept=".pdf,.doc,.docx" class="hidden" onchange="handleCV(this,'${jid}')"/>
-      </div>
-    </div>
-
-    <div class="space-y-1.5">
-      <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Preferred Teaching Mode</label>
-      <div class="flex gap-3 flex-wrap">
-        <label class="flex-1 min-w-[100px] flex items-center justify-center p-3 border border-outline-variant rounded-xl cursor-pointer hover:bg-surface-container-low transition-colors has-[:checked]:border-secondary-container has-[:checked]:bg-secondary-fixed">
-          <input class="hidden" name="mode-${jid}" type="radio" value="On-site"/><span class="text-sm font-medium">On-site</span>
-        </label>
-        <label class="flex-1 min-w-[100px] flex items-center justify-center p-3 border border-outline-variant rounded-xl cursor-pointer hover:bg-surface-container-low transition-colors has-[:checked]:border-secondary-container has-[:checked]:bg-secondary-fixed">
-          <input class="hidden" name="mode-${jid}" type="radio" value="Remote"/><span class="text-sm font-medium">Remote</span>
-        </label>
-        <label class="flex-1 min-w-[100px] flex items-center justify-center p-3 border border-outline-variant rounded-xl cursor-pointer hover:bg-surface-container-low transition-colors has-[:checked]:border-secondary-container has-[:checked]:bg-secondary-fixed">
-          <input class="hidden" name="mode-${jid}" type="radio" value="Both"/><span class="text-sm font-medium">Both</span>
-        </label>
-      </div>
-    </div>
-
-    <div class="space-y-1.5">
-      <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Tell Us About Yourself *</label>
-      <textarea required name="bio" rows="4" placeholder="Describe your background, expertise, why you want to teach at Charis Digital, and any relevant projects or achievements…"
-        class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all resize-none"></textarea>
-    </div>
-
-    <div class="space-y-1.5">
-      <label class="text-[11px] font-bold text-outline uppercase tracking-wider">Salary / Rate Expectation (Monthly ₦)</label>
-      <input name="salary" type="text" placeholder="e.g. ₦150,000 – ₦200,000 or Negotiable" class="field-input w-full px-4 py-3 rounded-xl border border-outline-variant focus:ring-2 focus:ring-secondary-container/30 focus:border-secondary-container outline-none bg-white transition-all"/>
-    </div>
-
-    <button type="submit" class="w-full bg-secondary-container text-on-secondary py-4 rounded-xl font-bold text-base hover:opacity-90 active:scale-[0.98] transition-all shadow-lg shadow-secondary/20 flex items-center justify-center gap-2">
-      <span class="material-symbols-outlined icon-filled">send</span> Submit Application
-    </button>
-  </form>`;
-}
-
-/* ── Skills tags ── */
-const skillsStore = {};
-function addSkill(e, jid){
-  if(e.key !== 'Enter' && e.key !== ',') return;
-  e.preventDefault();
-  const inp = e.target;
-  const val = inp.value.replace(',','').trim();
-  if(!val) return;
-  if(!skillsStore[jid]) skillsStore[jid] = [];
-  skillsStore[jid].push(val);
-  inp.value = '';
-  syncTags(jid);
-}
-function removeSkill(jid, i){
-  skillsStore[jid].splice(i,1);
-  syncTags(jid);
-}
-function syncTags(jid){
-  const box = document.getElementById('tagBox-'+jid);
-  const hidden = document.getElementById('skillsVal-'+jid);
-  if(box) box.innerHTML = (skillsStore[jid]||[]).map((s,i)=>
-    `<span class="skill-tag">${s}<button type="button" onclick="removeSkill('${jid}',${i})">×</button></span>`
-  ).join('');
-  if(hidden) hidden.value = (skillsStore[jid]||[]).join(', ');
-}
-
-/* ── CV upload ── */
-function handleCV(input, jid){
-  const f = input.files[0]; if(!f) return;
-  document.getElementById('cvZone-'+jid).classList.add('has-file');
-  document.getElementById('cvLabel-'+jid).textContent = '✓ '+f.name;
-}
-
-/* ── Drawer toggle ── */
-function toggleJob(jid){
-  const drawer = document.getElementById('drawer-'+jid);
-  const chev   = document.getElementById('chev-'+jid);
-  const card   = drawer ? drawer.previousElementSibling : null;
-  const isOpen = drawer && drawer.classList.contains('open');
-  // close all
-  document.querySelectorAll('.app-drawer.open').forEach(d=>{
-    d.classList.remove('open');
-    const id = d.id.replace('drawer-','');
-    const c = document.getElementById('chev-'+id);
-    const k = d.previousElementSibling;
-    if(c) c.style.transform='';
-    if(k) k.classList.remove('selected');
-  });
-  if(!isOpen && drawer){
-    drawer.classList.add('open');
-    if(chev) chev.style.transform='rotate(180deg)';
-    if(card) card.classList.add('selected');
-    setTimeout(()=>drawer.scrollIntoView({behavior:'smooth',block:'nearest'}),100);
-  }
-}
-
-/* ── Filter ── */
-function filterJobs(cat, btn){
-  document.querySelectorAll('.filter-tab').forEach(b=>{
-    b.classList.remove('active','bg-primary','text-white');
-    b.classList.add('bg-surface-container-high','text-on-surface-variant');
-  });
-  btn.classList.add('active','bg-primary','text-white');
-  btn.classList.remove('bg-surface-container-high','text-on-surface-variant');
-  document.querySelectorAll('.job-item').forEach(item=>{
-    const show = cat==='all' || item.dataset.cat===cat;
-    item.style.display = show ? '' : 'none';
-    if(!show){
-      const d = item.querySelector('.app-drawer');
-      if(d && d.classList.contains('open')){
-        d.classList.remove('open');
-        const id = d.id.replace('drawer-','');
-        const c = document.getElementById('chev-'+id);
-        if(c) c.style.transform='';
-        const k = d.previousElementSibling;
-        if(k) k.classList.remove('selected');
-      }
-    }
-  });
-}
-
-/* ── Submit ── */
-function submitApp(e, jid){
-  e.preventDefault();
-  const form = document.getElementById('form-'+jid);
-  const submitButton = form ? form.querySelector('button[type="submit"]') : null;
-  const cvInput = document.getElementById('cvFile-'+jid);
-  const formData = new FormData(form);
-
-  if (cvInput && cvInput.files && cvInput.files[0]) {
-    formData.append('cv', cvInput.files[0]);
-  }
-
-  if (submitButton) {
-    submitButton.disabled = true;
-    submitButton.classList.add('opacity-80', 'cursor-not-allowed');
-    submitButton.innerHTML = '<span class="material-symbols-outlined icon-filled">progress_activity</span>Submitting...';
-  }
-
-  fetch('/api/tutor-application', {
-    method: 'POST',
-    body: formData,
-  })
-    .then(async response => {
-      const payload = await response.json().catch(() => ({}));
-      if (!response.ok) {
-        throw new Error(payload.error || 'Submission failed. Please try again.');
-      }
-      return payload;
-    })
-    .then(() => {
-      document.getElementById('appSuccessModal').classList.add('active');
-      if (form) form.reset();
-      skillsStore[jid] = [];
-      syncTags(jid);
-      const cvZone = document.getElementById('cvZone-'+jid);
-      const cvLabel = document.getElementById('cvLabel-'+jid);
-      if (cvZone) cvZone.classList.remove('has-file');
-      if (cvLabel) cvLabel.textContent = 'Click to upload your CV';
-      toggleJob('__none__');
-    })
-    .catch(error => {
-      const message = window.CharisApi?.handleFetchError?.(error, error?.message) || error?.message || 'Submission failed. Please try again.';
-      console.error('Tutor application error:', error);
-      window.CharisApi?.showNetworkErrorBanner?.(message);
-    })
-    .finally(() => {
-      if (submitButton) {
-        submitButton.disabled = false;
-        submitButton.classList.remove('opacity-80', 'cursor-not-allowed');
-        submitButton.innerHTML = '<span class="material-symbols-outlined icon-filled">send</span> Submit Application';
-      }
-    });
-}
-
-window.addEventListener('click', e=>{ if(e.target.classList.contains('modal')) e.target.classList.remove('active'); });
-
-/* ── Init ── */
-document.addEventListener('DOMContentLoaded', function(){
+(function(){
   document.getElementById('mobileMenuBtn').addEventListener('click',function(){
     document.getElementById('mobileMenu').classList.toggle('hidden');
   });
-  fetch('/footer.html?v=20260525').then(r=>r.text()).then(h=>{ document.getElementById('site-footer').innerHTML=h; }).catch(()=>{});
-  renderJobs(JOBS);
-});
+  fetch('/footer.html?v=20261217').then(r=>r.text()).then(h=>{document.getElementById('site-footer').innerHTML=h;}).catch(()=>{});
+})();
 </script>
 </body>
 </html>
