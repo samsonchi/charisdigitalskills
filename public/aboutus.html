@@ -55,6 +55,7 @@ tailwind.config = {
 }
 </script>
 <link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="bootcamp.css">
 </head>
 <body class="bg-background text-on-surface font-body-base antialiased">
 
@@ -73,9 +74,10 @@ tailwind.config = {
       <a class="nav-item nav-link-active text-sm font-semibold py-1" href="aboutus.html">About Us</a>
       <a class="nav-item text-on-surface-variant text-sm font-semibold hover:text-secondary transition-colors duration-200 py-1" href="siwes.html">SIWES / IT Training</a>
       <a class="nav-item text-on-surface-variant text-sm font-semibold hover:text-secondary transition-colors duration-200 py-1" href="courses.html#certifications">Certifications</a>
+      <a class="holiday-link" href="bootcamp.html">Holiday Bootcamp</a>
     </nav>
     <div class="flex items-center gap-3">
-      <a href="https://forms.gle/HyoJKhL21fyKd68i6" class="header-enroll-btn bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm hover:opacity-90 active:scale-95 transition-all shadow-sm">
+      <a href="enroll.html" class="header-enroll-btn bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm hover:opacity-90 active:scale-95 transition-all shadow-sm">
         Enroll Now
       </a>
       <button class="md:hidden text-primary p-1" id="mobileMenuBtn">
@@ -90,6 +92,7 @@ tailwind.config = {
       <a class="font-semibold py-3 px-3 rounded-lg bg-surface-container text-primary" href="aboutus.html">About Us</a>
       <a class="text-on-surface-variant font-semibold py-3 px-3 rounded-lg hover:bg-surface-container" href="siwes.html">SIWES / IT Training</a>
       <a class="text-on-surface-variant font-semibold py-3 px-3 rounded-lg hover:bg-surface-container" href="courses.html#certifications">Certifications</a>
+      <a class="holiday-link" href="bootcamp.html">Holiday Bootcamp</a>
     </nav>
   </div>
 </header>
@@ -165,7 +168,7 @@ tailwind.config = {
         </div>
         <div class="flex flex-wrap gap-3">
           <a href="courses.html" class="inline-flex items-center justify-center gap-2 bg-white text-primary px-6 py-3 rounded-xl font-bold hover:bg-secondary-fixed transition-all">View Courses</a>
-          <a href="https://forms.gle/HyoJKhL21fyKd68i6" class="inline-flex items-center justify-center gap-2 bg-secondary-container text-on-secondary px-6 py-3 rounded-xl font-bold hover:opacity-90 transition-all">Enroll Now</a>
+          <a href="enroll.html" class="inline-flex items-center justify-center gap-2 bg-secondary-container text-on-secondary px-6 py-3 rounded-xl font-bold hover:opacity-90 transition-all">Enroll Now</a>
         </div>
       </div>
     </div>
@@ -178,7 +181,7 @@ tailwind.config = {
   document.getElementById('mobileMenuBtn').addEventListener('click',function(){
     document.getElementById('mobileMenu').classList.toggle('hidden');
   });
-  fetch('/footer.html?v=20261217').then(r=>r.text()).then(h=>{document.getElementById('site-footer').innerHTML=h;}).catch(()=>{});
+  fetch('/footer.html?v=20261218').then(r=>r.text()).then(h=>{document.getElementById('site-footer').innerHTML=h;}).catch(()=>{});
 })();
 </script>
 </body>

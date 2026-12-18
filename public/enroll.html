@@ -55,6 +55,7 @@ tailwind.config = {
 }
 </script>
 <link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="bootcamp.css">
 </head>
 <body class="bg-background text-on-background font-body-base antialiased">
 
@@ -74,9 +75,10 @@ tailwind.config = {
       <a class="nav-item text-on-surface-variant text-sm font-semibold hover:text-secondary transition-colors py-1" href="aboutus.html">About Us</a>
       <a class="nav-item text-on-surface-variant text-sm font-semibold hover:text-secondary transition-colors py-1" href="siwes.html">SIWES / IT Training</a>
       <a class="nav-item text-on-surface-variant text-sm font-semibold hover:text-secondary transition-colors py-1" href="courses.html#certifications">Certifications</a>
+      <a class="holiday-link" href="bootcamp.html">Holiday Bootcamp</a>
     </nav>
     <div class="flex items-center gap-3">
-      <a href="https://forms.gle/HyoJKhL21fyKd68i6" class="header-enroll-btn bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm active:scale-95 transition-all shadow-sm">Enroll Now</a>
+      <a href="enroll.html" class="header-enroll-btn bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm active:scale-95 transition-all shadow-sm">Enroll Now</a>
       <button class="md:hidden text-primary p-1" id="mobileMenuBtn"><span class="material-symbols-outlined">menu</span></button>
     </div>
   </div>
@@ -86,6 +88,7 @@ tailwind.config = {
       <a class="text-on-surface-variant font-semibold py-3 px-3 rounded-lg hover:bg-surface-container" href="careers.html">Careers</a>
       <a class="text-on-surface-variant font-semibold py-3 px-3 rounded-lg hover:bg-surface-container" href="aboutus.html">About Us</a>
       <a class="text-on-surface-variant font-semibold py-3 px-3 rounded-lg hover:bg-surface-container" href="siwes.html">SIWES / IT Training</a>
+      <a class="holiday-link" href="bootcamp.html">Holiday Bootcamp</a>
     </nav>
   </div>
 </header>
@@ -512,7 +515,7 @@ tailwind.config = {
   });
 
   // Footer
-  fetch('/footer.html?v=20261217').then(r=>r.text()).then(h=>{document.getElementById('site-footer').innerHTML=h;}).catch(()=>{});
+  fetch('/footer.html?v=20261218').then(r=>r.text()).then(h=>{document.getElementById('site-footer').innerHTML=h;}).catch(()=>{});
 
   // Pre-select course from URL
   const p = new URLSearchParams(window.location.search);
