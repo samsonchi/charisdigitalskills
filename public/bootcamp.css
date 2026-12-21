@@ -101,3 +101,12 @@ body.holiday { background:white }
   .holiday .academy-name { max-width:14em }
   .banner p { margin-bottom:24px }
 }
+
+.holiday #mobileMenu .hub-nav-link { padding:.75rem; color:#001031; font-weight:600 }
+@media (min-width:851px) and (max-width:1040px) {
+  .holiday .header-row>nav { display:none }
+  .holiday #mobileMenuBtn,.holiday #mobileMenu:not(.hidden) { display:block }
+}
+@media (min-width:1041px) {
+  .holiday .header-row>nav { gap:clamp(10px,1.25vw,18px) }
+}

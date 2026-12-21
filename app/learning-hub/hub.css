@@ -1,0 +1,182 @@
+body:has(.learning-hub) { margin: 0; }
+
+.learning-hub {
+  --navy: #001031;
+  --ink: #172744;
+  --muted: #465776;
+  --border: #d7dfed;
+  --soft: #f0f4fb;
+  --gold: #ffbb19;
+  background: #f8faff;
+  color: var(--ink);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.learning-hub *, .learning-hub *::before, .learning-hub *::after { box-sizing: border-box; }
+.learning-hub a { color: inherit; text-underline-offset: .2em; }
+.learning-hub :focus-visible { outline: 3px solid #9c5d00; outline-offset: 4px; }
+.learning-hub :is(h1, h2, h3, h4) { line-height: 1.2; margin: 0; }
+.learning-hub section, .hub-topic { scroll-margin-top: 1.5rem; }
+
+.hub-dashboard {
+  display: grid;
+  grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr);
+  min-height: 100vh;
+}
+.hub-sidebar {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  min-height: 100vh;
+  max-height: 100dvh;
+  overflow: auto;
+  background: var(--navy);
+  color: #e4edff;
+  padding: 1.25rem;
+}
+.hub-sidebar :focus-visible { outline-color: var(--gold); }
+.hub-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .3rem .55rem 1.3rem;
+  border-bottom: 1px solid #ffffff32;
+}
+.hub-brand a { max-width: 18ch; color: white; font-weight: 750; line-height: 1.25; text-decoration: none; }
+.hub-menu-group { margin-top: 1.3rem; }
+.hub-menu-group p {
+  padding: 0 .65rem;
+  margin: 0 0 .4rem;
+  color: #acbddc;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.hub-menu-group a {
+  display: block;
+  margin-block: .25rem;
+  padding: .65rem .75rem;
+  border-radius: .5rem;
+  font-size: .94rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.hub-menu-group a:hover { background: #1d355a; }
+.hub-menu-group a[aria-current] { background: var(--gold); color: var(--navy); }
+.hub-menu-toggle {
+  display: none;
+  min-height: 44px;
+  border: 1px solid #8399b7;
+  border-radius: .5rem;
+  padding: .4rem .65rem;
+  background: transparent;
+  color: white;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.hub-content { min-width: 0; }
+.hub-content:focus { outline: none; }
+.hub-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6rem 1rem;
+  padding: 1rem clamp(1rem, 3vw, 2.5rem);
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+.hub-topbar h1 { font-size: clamp(.82rem, 1.55vw, 1.05rem); letter-spacing: .04em; }
+.hub-topbar a { font-size: .875rem; font-weight: 650; }
+.hub-view { max-width: 68rem; padding: clamp(1rem, 4vw, 3rem); }
+.hub-view[hidden] { display: none; }
+.hub-page-heading { margin-bottom: 1.5rem; }
+.hub-page-heading h2 { font-size: clamp(1.65rem, 4vw, 2.6rem); letter-spacing: -.035em; }
+.hub-page-heading p { margin: .5rem 0 0; color: var(--muted); }
+.hub-course-list { display: grid; gap: 1rem; }
+.hub-topic { border: 1px solid var(--border); border-radius: .85rem; background: white; overflow-wrap: anywhere; }
+.hub-course, .hub-topic-heading, .hub-lesson, .hub-panel { padding: clamp(1rem, 3vw, 2rem); }
+.hub-course h3 { font-size: 1.3rem; }
+.hub-course-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .85rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+.hub-course-row p { margin: 0 0 .35rem; color: var(--muted); font-size: .875rem; }
+.hub-topic-heading { background: var(--soft); border-radius: .85rem .85rem 0 0; }
+.hub-topic-heading h2 { font-size: clamp(1.5rem, 3vw, 2.4rem); }
+.hub-topic-heading p { color: var(--muted); margin: 0 0 .65rem; }
+.hub-lesson > .hub-button { margin-top: .5rem; }
+.learning-hub a.hub-button { display: inline-flex; align-items: center; gap: .5rem; color: var(--navy); text-decoration: none; }
+.learning-hub a.hub-whatsapp { background: #08634b; color: white; border-color: #08634b; }
+.learning-hub a.hub-whatsapp:hover { background: #064b39; }
+.hub-lesson h4, .hub-panel h4 { margin-top: 1.5rem; }
+.hub-lesson li + li { margin-top: .25rem; }
+.hub-lesson ul, .hub-review ol { padding-left: 1.35rem; }
+.hub-panel { border-top: 1px solid var(--border); }
+.hub-practical { display: grid; gap: 1rem; }
+.hub-practical label { display: grid; gap: .35rem; font-weight: 650; }
+.hub-practical textarea {
+  min-height: 4rem;
+  resize: vertical;
+  padding: .65rem;
+  border: 1px solid #8290aa;
+  border-radius: .45rem;
+  font: inherit;
+  font-weight: 400;
+  color: inherit;
+}
+.hub-practical .hub-button { justify-self: start; }
+
+.hub-round, .hub-score {
+  padding: .75rem 1rem;
+  border-radius: .45rem;
+  background: var(--soft);
+  font-weight: 650;
+}
+.hub-question {
+  min-width: 0;
+  margin: 1.15rem 0;
+  padding: .5rem .65rem .65rem;
+  border: 1px solid var(--border);
+  border-radius: .6rem;
+}
+.hub-question legend { padding: 0 .35rem; font-weight: 700; }
+.hub-option { display: flex; align-items: flex-start; gap: .65rem; padding: .6rem; cursor: pointer; }
+.hub-option:has(input:checked) { background: var(--soft); border-radius: .35rem; }
+.hub-option input { flex: 0 0 auto; margin: .4rem 0 0; accent-color: var(--navy); }
+.hub-review { margin-top: .75rem; padding: .75rem; border: 1px solid var(--border); border-radius: .5rem; }
+.hub-review summary { font-weight: 650; cursor: pointer; }
+.hub-review p { margin: .35rem 0; }
+.hub-review li + li { margin-top: .85rem; }
+.hub-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.hub-button {
+  min-height: 44px;
+  padding: .55rem 1rem;
+  background: var(--gold);
+  color: var(--navy);
+  border: 1px solid var(--gold);
+  border-radius: .45rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.hub-button:hover { background: #ffd16a; }
+.hub-secondary { border-color: var(--border); background: white; }
+.hub-secondary:hover { background: var(--soft); }
+@media (max-width: 740px) {
+  .hub-dashboard { display: block; }
+  .hub-sidebar { position: static; padding: .65rem 1rem; min-height: 0; max-height: none; }
+  .hub-brand { padding: 0; border-bottom: 0; }
+  .hub-menu-toggle { display: inline-block; }
+  .hub-menu { display: none; }
+  .hub-menu.is-open { display: block; padding-bottom: .35rem; }
+}
