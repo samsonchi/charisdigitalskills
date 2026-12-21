@@ -1,547 +1,688 @@
 [
   {
     "id": "mobile-app-development",
-    "title": "Mobile App Development",
+    "title": "Application Development",
     "topics": [
       {
         "id": "getting-started",
-        "title": "Getting Started with Mobile App Development",
+        "title": "Introduction to Application Development",
         "duration": "About 30 minutes",
         "level": "Beginner",
         "sections": [
           {
-            "title": "What you will learn",
+            "title": "What Is Application Development?",
             "blocks": [
               [
-                "By the end of this topic, you should be able to:"
+                "Think about the applications you use every day. You may use WhatsApp to communicate with friends, Google Maps to find locations, or Microsoft Word to prepare assignments."
               ],
               [
-                "- Explain what mobile app development means.",
-                "- Identify the different types of mobile applications.",
-                "- Give examples of popular mobile apps.",
-                "- Explain how mobile apps are developed.",
-                "- Identify some tools used by app developers."
+                "Have you ever wondered how these applications are created?"
+              ],
+              [
+                "Application development is the process of creating computer programs that help people perform different tasks. It involves planning what an application should do, designing how it will look, writing the instructions that make it work, testing it and making improvements when necessary."
+              ],
+              [
+                "For example, imagine a university student who finds it difficult to keep track of lecture timetables. A developer could create a timetable application that helps students organise their classes and receive reminders."
+              ],
+              [
+                "This is one way application development can solve everyday problems."
               ]
             ]
           },
           {
-            "title": "What is mobile app development?",
+            "title": "What Is an Application?",
             "blocks": [
               [
-                "Have you ever used WhatsApp to send a message, YouTube to watch a video, or Google Maps to find a location? These are all examples of mobile applications."
+                "An application, commonly called an app, is a computer program designed to help users carry out specific activities."
               ],
               [
-                "Mobile app development is the process of creating applications that people can use on smartphones and tablets. It involves planning what the app should do, designing how it will look, writing the code, testing it and making it available for people to use."
+                "Applications are developed for different purposes. Some help us communicate, others help us learn, work, shop, entertain ourselves or manage information."
               ],
               [
-                "The goal is to build applications that solve problems and make everyday activities easier."
+                "Examples include:"
               ],
               [
-                "Some examples of mobile applications are:"
+                "- WhatsApp – used for messaging and communication.",
+                "- Microsoft Word – used for typing and editing documents.",
+                "- Microsoft Excel – used for calculations and organising information.",
+                "- Google Maps – helps users find locations and directions.",
+                "- Zoom – used for online meetings and classes.",
+                "- Instagram – used for sharing pictures, videos and messages."
               ],
               [
-                "- WhatsApp: for chatting and making calls.",
-                "- Facebook: for connecting with people.",
-                "- YouTube: for watching and sharing videos.",
-                "- Google Maps: for finding places and directions.",
-                "- Opay: for sending money and paying bills.",
-                "- Duolingo: for learning new languages."
+                "Most of these applications have become part of our everyday activities."
               ]
             ]
           },
           {
-            "title": "Types of mobile applications",
+            "title": "Types of Applications",
             "blocks": [
               [
-                "Not all mobile applications are developed in the same way. There are three common types."
+                "Applications can be grouped into different categories based on where and how they are used."
               ],
               [
-                "A. Native applications"
+                "A. Desktop Applications"
               ],
               [
-                "Native apps are built specifically for an operating system, such as Android or iOS. For example, an Android app may be developed using Kotlin, while an iOS app may be developed using Swift."
+                "Desktop applications are programs installed on computers such as laptops and desktop PCs."
               ],
               [
-                "B. Web applications"
+                "They are commonly used for office work, education, graphics, video editing and other activities."
               ],
               [
-                "These are applications that users access through a web browser, such as Chrome or Safari. They usually do not need to be installed from an app store. Examples include online learning platforms and web-based banking services."
+                "Examples:"
               ],
               [
-                "C. Hybrid applications"
+                "- Microsoft Word",
+                "- Microsoft Excel",
+                "- VLC Media Player",
+                "- Adobe Photoshop"
               ],
               [
-                "Hybrid apps combine web technologies with features that allow them to run like installed mobile applications. They can be developed for more than one platform. Some technologies used to build them include Ionic and Capacitor."
+                "For example, a student can use Microsoft Word to type an assignment on a laptop."
               ],
               [
-                "Building for more than one platform: some tools, such as Flutter, let developers write one app that runs on both Android and iOS. This saves time because the developer does not build the app twice."
+                "B. Web Applications"
+              ],
+              [
+                "Web applications are programs that users access through web browsers such as Google Chrome, Microsoft Edge or Firefox."
+              ],
+              [
+                "Many web applications do not require users to install the software on their computers."
+              ],
+              [
+                "Examples:"
+              ],
+              [
+                "- Gmail",
+                "- Google Docs",
+                "- Canva",
+                "- Online banking platforms"
+              ],
+              [
+                "For example, you can open Google Docs in your browser and prepare a document online."
+              ],
+              [
+                "C. Mobile Applications"
+              ],
+              [
+                "Mobile applications are designed mainly for smartphones and tablets."
+              ],
+              [
+                "They help users perform activities while on the move."
+              ],
+              [
+                "Examples:"
+              ],
+              [
+                "- WhatsApp",
+                "- TikTok",
+                "- Instagram",
+                "- Google Maps",
+                "- Mobile banking applications"
+              ],
+              [
+                "For example, you can use a mobile banking application to check your account balance or transfer money."
+              ],
+              [
+                "Remember: Some applications can work across more than one platform. For example, WhatsApp has mobile, desktop and web versions."
               ]
             ]
           },
           {
-            "title": "Why are mobile applications important?",
+            "title": "Why Is Application Development Important?",
             "blocks": [
               [
-                "Think about how difficult some everyday activities would be without mobile apps. Today, people use mobile applications to:"
+                "Application development plays an important role in our daily lives because it helps people work more easily and efficiently."
               ],
               [
-                "- Communicate with friends, family and colleagues.",
-                "- Attend online classes and learn new skills.",
-                "- Transfer money and pay bills.",
-                "- Shop for goods and services.",
-                "- Book appointments and access healthcare services.",
-                "- Find locations and plan journeys.",
-                "- Run and manage businesses."
+                "Some of its benefits include:"
               ],
               [
-                "Mobile apps have become an important part of how people live, learn and work."
+                "1. Makes work easier: Applications help us complete tasks that would otherwise take more time."
+              ],
+              [
+                "2. Improves communication: Applications such as WhatsApp and Zoom make it easier to communicate with people in different locations."
+              ],
+              [
+                "3. Supports education: Students and teachers use applications for online learning, research, assignments and communication."
+              ],
+              [
+                "4. Helps businesses: Businesses use applications to manage customers, payments, sales and records."
+              ],
+              [
+                "5. Saves time: Applications can perform certain tasks quickly and automatically."
+              ],
+              [
+                "6. Creates job opportunities: Application development provides career opportunities for people interested in technology."
+              ],
+              [
+                "7. Solves everyday problems: Developers create applications to address challenges in education, healthcare, transportation, banking and other areas."
               ]
             ]
           },
           {
-            "title": "How is a mobile application developed?",
+            "title": "Who Is an Application Developer?",
             "blocks": [
               [
-                "Building an app takes more than just writing code. Developers usually follow these steps:"
+                "An application developer is someone who creates and maintains software applications."
               ],
               [
-                "- Getting the idea: first, identify a problem the app should solve.",
-                "- Planning: decide what the app should do and who will use it.",
-                "- Designing: plan how the app will look and how users will move from one screen to another.",
-                "- Development: write the code and build the app.",
-                "- Testing: check that everything works properly and fix any errors.",
-                "- Publishing: make the app available for people to download or use.",
-                "- Maintenance: improve the app, fix problems and introduce updates when necessary."
+                "Application developers use programming languages and development tools to turn ideas into working applications."
+              ],
+              [
+                "For example, when a developer creates an application that allows students to check their examination results online, the developer is providing a digital solution to a real need."
+              ],
+              [
+                "What Does an Application Developer Do?"
+              ],
+              [
+                "Some of the activities involved in application development include:"
+              ],
+              [
+                "- Understanding what users need.",
+                "- Planning how the application will work.",
+                "- Designing the application interface.",
+                "- Writing computer instructions (code).",
+                "- Testing the application to identify errors.",
+                "- Correcting problems.",
+                "- Updating the application when improvements are needed."
+              ],
+              [
+                "Application development requires problem-solving, creativity, logical thinking and a willingness to learn."
               ]
             ]
           },
           {
-            "title": "Who is a mobile app developer?",
+            "title": "Tools Used for Application Development",
             "blocks": [
               [
-                "A mobile app developer is someone who creates applications for smartphones and tablets. App developers use programming languages, design tools and other technologies to turn ideas into working applications."
+                "Developers use different software tools to create applications. These tools help them write code, design interfaces, test applications and correct errors."
               ],
               [
-                "For example, a developer could create a school app that allows students to check their results, receive announcements and access learning materials."
+                "Let's look at four examples."
+              ],
+              [
+                "1. Visual Studio Code (VS Code)"
+              ],
+              [
+                "Visual Studio Code, commonly called VS Code, is a code editor developed by Microsoft."
+              ],
+              [
+                "Developers use it to write and edit programming code. It supports several programming languages and can be extended with additional features."
+              ],
+              [
+                "2. Android Studio"
+              ],
+              [
+                "Android Studio is a development environment used mainly for creating Android applications."
+              ],
+              [
+                "It provides tools that developers use to write code, design app interfaces, test applications and identify errors."
+              ],
+              [
+                "3. Flutter"
+              ],
+              [
+                "Flutter is a software development framework created by Google."
+              ],
+              [
+                "It allows developers to build applications for different platforms, including Android, iOS, web and desktop, using a shared codebase."
+              ],
+              [
+                "4. React Native"
+              ],
+              [
+                "React Native is a framework used to create mobile applications using JavaScript or TypeScript and React."
+              ],
+              [
+                "It allows developers to build applications for Android and iOS."
+              ],
+              [
+                "Important: These tools do not all serve exactly the same purpose. VS Code is a code editor, Android Studio is a development environment, while Flutter and React Native are development frameworks."
               ]
             ]
           },
           {
-            "title": "Tools used in mobile app development",
+            "title": "Basic Stages of Application Development",
             "blocks": [
               [
-                "There are different tools developers use when building mobile applications. Some popular ones include:"
+                "Creating an application involves several stages. Developers generally follow these steps:"
               ],
               [
-                "- Android Studio: used mainly for building Android applications.",
-                "- Flutter: helps developers build apps for Android, iOS and other platforms.",
-                "- Visual Studio Code: a code editor used for writing and managing application code.",
-                "- Xcode: Apple's development tool for creating iOS applications.",
-                "- Figma: used to design app screens and layouts before development.",
-                "- Firebase: provides services such as user authentication and data storage."
+                "Step 1: Identify the Problem"
               ],
               [
-                "You do not need to master all these tools at once. As you progress through this course, you will learn how and when to use them."
+                "First, the developer identifies a problem that needs a solution."
               ],
               [
-                "Key terms"
+                "Example: Students need an easier way to access their lecture timetables."
               ],
               [
-                "- Native app: an app built specifically for one operating system, such as Android or iOS.",
-                "- Hybrid app: an app that combines web technologies with features that let it run like an installed app.",
-                "- Bug: an error in an app that stops it from working properly."
+                "Step 2: Plan the Application"
+              ],
+              [
+                "The developer decides what the application should do and the features it should have."
+              ],
+              [
+                "Step 3: Design the Application"
+              ],
+              [
+                "The developer plans how the application will look and how users will interact with it."
+              ],
+              [
+                "Step 4: Develop the Application"
+              ],
+              [
+                "The developer writes the code and builds the application using suitable development tools."
+              ],
+              [
+                "Step 5: Test the Application"
+              ],
+              [
+                "The application is tested to check whether its features work correctly and to identify errors."
+              ],
+              [
+                "Step 6: Release the Application"
+              ],
+              [
+                "After testing, the application can be made available to users."
+              ],
+              [
+                "Step 7: Maintain and Improve the Application"
+              ],
+              [
+                "Developers continue to fix problems, improve features and release updates when necessary."
               ]
             ]
           },
           {
-            "title": "What have you learned?",
+            "title": "Lesson Summary",
             "blocks": [
               [
-                "In this topic, you have learned what mobile app development means, the different types of mobile applications, why they are useful and the basic steps involved in creating them. You have also been introduced to some of the tools developers use."
+                "Application development is the process of creating software applications to help people perform tasks and solve problems."
               ],
               [
-                "In the next topic, we will look more closely at the different types of mobile applications and understand how they differ."
+                "Applications can be desktop-based, web-based or mobile-based. They are used in education, communication, business, banking, entertainment and many other areas."
+              ],
+              [
+                "Application developers use tools such as Visual Studio Code, Android Studio, Flutter and React Native to create and maintain applications."
+              ],
+              [
+                "Understanding these basic concepts provides a good foundation for anyone interested in learning application development."
               ]
             ]
           }
         ],
         "activity": {
-          "intro": "Choose any mobile application you use regularly on your smartphone. It could be WhatsApp, Facebook, YouTube or any other app.",
+          "intro": "Complete the following activities in your own words. There is no single correct answer. We want to see your understanding and creativity.",
           "prompts": [
-            "What is the name of the app?",
-            "What do you mainly use it for?",
-            "Who do you think the app was designed for?",
-            "Mention three things you can do with the app.",
-            "What problem does the app help to solve?",
-            "What do you like most about its design?"
+            "Applications Around You. Identify five applications you use regularly. For each, give its name, what you use it for, and whether it is a desktop, web or mobile application.",
+            "Development Tools. Mention at least two tools used in application development and briefly explain what each one does.",
+            "Your Application Idea. What application would you like to develop?",
+            "What problem would your application solve?",
+            "Who would benefit from using it?"
           ]
         },
         "rounds": [
           {
             "number": 1,
-            "title": "Warm-up (true or false)",
+            "title": "Multiple choice",
             "questions": [
               {
                 "id": 1,
-                "prompt": "Mobile app development is the process of creating applications for smartphones and tablets.",
+                "prompt": "What is application development?",
+                "feedback": "Application development involves creating, testing and maintaining software applications.",
                 "options": [
-                  "True",
-                  "False"
+                  "Playing computer games",
+                  "Creating and maintaining software applications",
+                  "Watching videos",
+                  "Typing documents"
                 ],
-                "answer": 0,
-                "feedback": "Mobile app development creates software for phones and tablets."
+                "answer": 1
               },
               {
                 "id": 2,
-                "prompt": "Mobile app development only means writing code.",
+                "prompt": "What is an application?",
+                "feedback": "An application is a software program that helps users perform particular activities.",
                 "options": [
-                  "True",
-                  "False"
+                  "A computer program designed to perform specific tasks",
+                  "A computer keyboard",
+                  "An internet cable",
+                  "A printer"
                 ],
-                "answer": 1,
-                "feedback": "Writing code is one step. Development also involves planning, design, testing and maintenance."
+                "answer": 0
               },
               {
                 "id": 3,
-                "prompt": "Native apps are built specifically for an operating system such as Android or iOS.",
+                "prompt": "Which of the following is an example of a desktop application?",
+                "feedback": "Microsoft Word is commonly installed and used on desktop and laptop computers.",
                 "options": [
-                  "True",
-                  "False"
+                  "Microsoft Word",
+                  "WhatsApp",
+                  "Instagram",
+                  "TikTok"
                 ],
-                "answer": 0,
-                "feedback": "A native app targets a specific operating system."
+                "answer": 0
               },
               {
                 "id": 4,
-                "prompt": "Web apps are usually accessed through a web browser such as Chrome or Safari.",
+                "prompt": "Which of these is an example of a web application?",
+                "feedback": "Gmail can be accessed through a web browser.",
                 "options": [
-                  "True",
-                  "False"
+                  "Gmail",
+                  "Notepad",
+                  "Paint",
+                  "Calculator"
                 ],
-                "answer": 0,
-                "feedback": "Web apps open in browsers such as Chrome or Safari."
+                "answer": 0
               },
               {
                 "id": 5,
-                "prompt": "Hybrid apps can be developed for more than one platform.",
+                "prompt": "Which application is commonly used for instant messaging?",
+                "feedback": "WhatsApp allows users to exchange messages, make calls and share files.",
                 "options": [
-                  "True",
-                  "False"
+                  "Excel",
+                  "WhatsApp",
+                  "Photoshop",
+                  "PowerPoint"
                 ],
-                "answer": 0,
-                "feedback": "Hybrid apps use web technologies and can target multiple platforms."
+                "answer": 1
               },
               {
                 "id": 6,
-                "prompt": "The developer's work ends the moment an app is published.",
+                "prompt": "Who is an application developer?",
+                "feedback": "Application developers create software solutions to meet users' needs.",
                 "options": [
-                  "True",
-                  "False"
+                  "Someone who repairs furniture",
+                  "Someone who creates and maintains software applications",
+                  "Someone who sells computer accessories",
+                  "Someone who prints documents"
                 ],
-                "answer": 1,
-                "feedback": "Maintenance continues after release through fixes and updates."
+                "answer": 1
               },
               {
                 "id": 7,
-                "prompt": "Figma is used to write the code for Android apps.",
+                "prompt": "Which of these is a code editor?",
+                "feedback": "Visual Studio Code helps developers write and edit programming code.",
                 "options": [
-                  "True",
-                  "False"
+                  "Visual Studio Code",
+                  "Microsoft Excel",
+                  "VLC Media Player",
+                  "Google Maps"
                 ],
-                "answer": 1,
-                "feedback": "Figma is used to design screens and layouts."
+                "answer": 0
               },
               {
                 "id": 8,
-                "prompt": "You must master every developer tool before you can start learning.",
+                "prompt": "Which tool is mainly used for developing Android applications?",
+                "feedback": "Android Studio provides tools for building and testing Android applications.",
                 "options": [
-                  "True",
-                  "False"
+                  "Microsoft Word",
+                  "Android Studio",
+                  "PowerPoint",
+                  "Google Chrome"
                 ],
-                "answer": 1,
-                "feedback": "You can learn the tools one at a time as you build."
+                "answer": 1
+              },
+              {
+                "id": 9,
+                "prompt": "Flutter was developed by which company?",
+                "feedback": "Google developed Flutter as a framework for building applications across different platforms.",
+                "options": [
+                  "Microsoft",
+                  "Google",
+                  "Meta",
+                  "Apple"
+                ],
+                "answer": 1
+              },
+              {
+                "id": 10,
+                "prompt": "React Native is commonly used to develop:",
+                "feedback": "React Native helps developers create applications for Android and iOS.",
+                "options": [
+                  "Mobile applications",
+                  "Printed books",
+                  "Computer hardware",
+                  "Internet cables"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 11,
+                "prompt": "Which of these is NOT one of the three application types discussed in this lesson?",
+                "feedback": "The lesson covers desktop, web and mobile applications.",
+                "options": [
+                  "Desktop application",
+                  "Web application",
+                  "Mobile application",
+                  "Mechanical application"
+                ],
+                "answer": 3
+              },
+              {
+                "id": 12,
+                "prompt": "What should a developer do before starting to build an application?",
+                "feedback": "Understanding the problem helps the developer plan a useful application.",
+                "options": [
+                  "Advertise it",
+                  "Identify the problem it should solve",
+                  "Sell it",
+                  "Delete existing files"
+                ],
+                "answer": 1
+              },
+              {
+                "id": 13,
+                "prompt": "Why do developers test applications?",
+                "feedback": "Testing helps developers discover problems before an application is released.",
+                "options": [
+                  "To identify errors and check that features work properly",
+                  "To change the computer's colour",
+                  "To delete all files",
+                  "To switch off the computer"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 14,
+                "prompt": "Which application is commonly used for calculations and organising information in spreadsheets?",
+                "feedback": "Microsoft Excel is used to organise, calculate and analyse data.",
+                "options": [
+                  "Microsoft Excel",
+                  "WhatsApp",
+                  "Instagram",
+                  "TikTok"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 15,
+                "prompt": "What does application maintenance involve?",
+                "feedback": "Maintenance ensures that an application continues to work properly and remains useful.",
+                "options": [
+                  "Ignoring errors",
+                  "Fixing problems and improving an application",
+                  "Deleting the application",
+                  "Switching off the internet"
+                ],
+                "answer": 1
               }
             ]
           },
           {
             "number": 2,
-            "title": "Apps and their types",
+            "title": "True or false",
             "questions": [
               {
-                "id": 9,
-                "prompt": "Which best describes mobile app development?",
-                "options": [
-                  "Creating applications for smartphones and tablets",
-                  "Repairing broken phones",
-                  "Selling data bundles",
-                  "Designing phone covers"
-                ],
-                "answer": 0,
-                "feedback": "The lesson defines mobile app development as building apps for smartphones and tablets."
-              },
-              {
-                "id": 10,
-                "prompt": "Which app is mainly used for finding places and directions?",
-                "options": [
-                  "Duolingo",
-                  "Google Maps",
-                  "YouTube",
-                  "Facebook"
-                ],
-                "answer": 1,
-                "feedback": "Google Maps provides directions and helps users find places."
-              },
-              {
-                "id": 11,
-                "prompt": "What is Duolingo used for?",
-                "options": [
-                  "Chatting and making calls",
-                  "Digital payments",
-                  "Learning new languages",
-                  "Watching videos"
-                ],
-                "answer": 2,
-                "feedback": "Duolingo helps people practise languages."
-              },
-              {
-                "id": 12,
-                "prompt": "What is a native app?",
-                "options": [
-                  "An app that runs only in a web browser",
-                  "An app built specifically for an operating system such as Android or iOS",
-                  "An app that needs no installation on any phone",
-                  "A set of paper designs for an app"
-                ],
-                "answer": 1,
-                "feedback": "Native apps are built for a specific operating system, such as Android or iOS."
-              },
-              {
-                "id": 13,
-                "prompt": "According to the lesson, which language may be used to build an iOS app?",
-                "options": [
-                  "Kotlin",
-                  "Swift",
-                  "HTML",
-                  "Excel"
-                ],
-                "answer": 1,
-                "feedback": "Swift is commonly used for iOS development."
-              },
-              {
-                "id": 14,
-                "prompt": "Which type of app is accessed through a web browser and usually needs no app store installation?",
-                "options": [
-                  "Native app",
-                  "Web app",
-                  "Hybrid app",
-                  "Offline app"
-                ],
-                "answer": 1,
-                "feedback": "Web apps typically run in a browser."
-              },
-              {
-                "id": 15,
-                "prompt": "What do hybrid apps combine?",
-                "options": [
-                  "Web technologies with features that let them run like installed apps",
-                  "Two different phones",
-                  "Paper designs and finished code",
-                  "Android tools and iOS tools only"
-                ],
-                "answer": 0,
-                "feedback": "Hybrid apps combine web technologies with features that let them run like installed apps."
-              },
-              {
                 "id": 16,
-                "prompt": "Which of these is a technology used to build hybrid apps?",
+                "prompt": "Application development involves creating software applications.",
+                "feedback": "Applications are developed to help users perform different tasks.",
                 "options": [
-                  "Photoshop",
-                  "Excel",
-                  "Ionic and Capacitor",
-                  "Notepad"
+                  "True",
+                  "False"
                 ],
-                "answer": 2,
-                "feedback": "Ionic and Capacitor are examples of hybrid app technologies."
+                "answer": 0
+              },
+              {
+                "id": 17,
+                "prompt": "Microsoft Word is an example of a desktop application.",
+                "feedback": "Microsoft Word can be installed and used on a computer.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 18,
+                "prompt": "Every application must be installed before it can be used.",
+                "feedback": "Many web applications can be accessed directly through a browser.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1
+              },
+              {
+                "id": 19,
+                "prompt": "WhatsApp is commonly used as a mobile application.",
+                "feedback": "WhatsApp is widely used on smartphones.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 20,
+                "prompt": "Android Studio is used mainly for Android application development.",
+                "feedback": "It provides tools for developing and testing Android applications.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 21,
+                "prompt": "Application developers do not need to test their applications.",
+                "feedback": "Testing helps identify errors and confirms that the application works correctly.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1
+              },
+              {
+                "id": 22,
+                "prompt": "Flutter can be used to build applications for different platforms.",
+                "feedback": "Flutter supports mobile, web and desktop development.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 23,
+                "prompt": "Application development can help solve everyday problems.",
+                "feedback": "Applications are often created to make everyday activities easier.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 24,
+                "prompt": "Visual Studio Code is a code editor.",
+                "feedback": "Developers use it to write and edit programming code.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0
+              },
+              {
+                "id": 25,
+                "prompt": "Application maintenance is part of the development process.",
+                "feedback": "Developers maintain applications by fixing problems and improving their features.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0
               }
             ]
           },
           {
             "number": 3,
-            "title": "How an app is developed",
+            "title": "Practical and scenario-based",
             "questions": [
-              {
-                "id": 17,
-                "prompt": "What is the first step in developing an app?",
-                "options": [
-                  "Publishing the app",
-                  "Getting the idea by identifying a problem to solve",
-                  "Testing the app",
-                  "Maintenance"
-                ],
-                "answer": 1,
-                "feedback": "Start by identifying the problem the app should solve."
-              },
-              {
-                "id": 18,
-                "prompt": "What do developers decide during planning?",
-                "options": [
-                  "What the app should do and who will use it",
-                  "The colour of the phone",
-                  "How many people have downloaded it",
-                  "How to fix errors after launch"
-                ],
-                "answer": 0,
-                "feedback": "Planning establishes what the app should do and who needs it."
-              },
-              {
-                "id": 19,
-                "prompt": "What happens during the designing step?",
-                "options": [
-                  "Fixing errors after launch",
-                  "Writing the code",
-                  "Planning how the app looks and how users move from one screen to another",
-                  "Making the app available for download"
-                ],
-                "answer": 2,
-                "feedback": "Designing covers the appearance of screens and how users navigate between them."
-              },
-              {
-                "id": 20,
-                "prompt": "In which step is the code written and the app built?",
-                "options": [
-                  "Planning",
-                  "Designing",
-                  "Publishing",
-                  "Development"
-                ],
-                "answer": 3,
-                "feedback": "During development, the team writes the code and builds the app."
-              },
-              {
-                "id": 21,
-                "prompt": "What does testing mean?",
-                "options": [
-                  "Making the app available for download",
-                  "Improving the app after launch",
-                  "Checking that everything works properly and fixing errors",
-                  "Choosing who will use the app"
-                ],
-                "answer": 2,
-                "feedback": "Testing checks that the app works and helps the team find and fix errors."
-              },
-              {
-                "id": 22,
-                "prompt": "What does publishing mean?",
-                "options": [
-                  "Making the app available for people to download or use",
-                  "Writing the code",
-                  "Checking for errors",
-                  "Getting the first idea"
-                ],
-                "answer": 0,
-                "feedback": "Publishing makes the app available for people to use or download."
-              },
-              {
-                "id": 23,
-                "prompt": "Which step includes improving the app, fixing problems and releasing updates?",
-                "options": [
-                  "Getting the idea",
-                  "Planning",
-                  "Publishing",
-                  "Maintenance"
-                ],
-                "answer": 3,
-                "feedback": "Maintenance includes fixes, improvements and updates after release."
-              },
-              {
-                "id": 24,
-                "prompt": "Someone who creates applications for smartphones and tablets is called what?",
-                "options": [
-                  "Network technician",
-                  "Mobile app developer",
-                  "Phone seller",
-                  "Web hosting agent"
-                ],
-                "answer": 1,
-                "feedback": "A mobile app developer builds applications for phones and tablets."
-              }
-            ]
-          },
-          {
-            "number": 4,
-            "title": "Tools and real-life thinking",
-            "questions": [
-              {
-                "id": 25,
-                "prompt": "Which tool is used mainly for building Android apps?",
-                "options": [
-                  "Xcode",
-                  "Figma",
-                  "Android Studio",
-                  "Firebase"
-                ],
-                "answer": 2,
-                "feedback": "Android Studio is used primarily for Android development."
-              },
               {
                 "id": 26,
-                "prompt": "Which tool is Apple's development tool for creating iOS apps?",
+                "prompt": "A university wants to create an application that allows lecturers to record students' attendance. What is being developed?",
+                "feedback": "An attendance management application is software designed to solve an administrative problem.",
                 "options": [
-                  "Xcode",
-                  "Flutter",
-                  "Figma",
-                  "Android Studio"
+                  "A software application",
+                  "Computer hardware",
+                  "A network cable",
+                  "A printer"
                 ],
-                "answer": 0,
-                "feedback": "Xcode is Apple’s development tool for iOS apps."
+                "answer": 0
               },
               {
                 "id": 27,
-                "prompt": "What is Figma used for?",
+                "prompt": "A student opens Gmail using Google Chrome on a laptop. Which type of application is being used?",
+                "feedback": "Gmail accessed through a web browser is a web application.",
                 "options": [
-                  "Storing user data",
-                  "Writing Android code",
-                  "Publishing apps to app stores",
-                  "Designing app screens and layouts before development"
+                  "Desktop application",
+                  "Web application",
+                  "Computer hardware",
+                  "Operating system"
                 ],
-                "answer": 3,
-                "feedback": "Figma supports screen design and layout before development."
+                "answer": 1
               },
               {
                 "id": 28,
-                "prompt": "What does Firebase provide?",
+                "prompt": "A developer wants to create an Android application. Which tool would be suitable?",
+                "feedback": "Android Studio provides development tools for building Android applications.",
                 "options": [
-                  "Services such as user authentication and data storage",
-                  "Screen layouts and designs",
-                  "A way to build iOS apps only",
-                  "A code editor"
+                  "Android Studio",
+                  "Microsoft Excel",
+                  "VLC Media Player",
+                  "Microsoft PowerPoint"
                 ],
-                "answer": 0,
-                "feedback": "Firebase provides services such as authentication and data storage."
+                "answer": 0
               },
               {
                 "id": 29,
-                "prompt": "What does Flutter help developers do?",
-                "options": [
-                  "Design app screens only",
-                  "Build apps for Android, iOS and other platforms",
-                  "Store user data",
-                  "Edit photos"
-                ],
-                "answer": 1,
-                "feedback": "Flutter helps teams build apps for Android, iOS and other platforms."
+                "prompt": "Mention two tools or frameworks used in application development.",
+                "feedback": "These are examples of tools and frameworks used by application developers.",
+                "type": "tools",
+                "acceptedTools": [
+                  [
+                    "Visual Studio Code",
+                    "VS Code",
+                    "VSCode"
+                  ],
+                  [
+                    "Android Studio"
+                  ],
+                  [
+                    "Flutter"
+                  ],
+                  [
+                    "React Native"
+                  ]
+                ]
               },
               {
                 "id": 30,
-                "prompt": "A developer wants to build a school app for checking results and receiving announcements. What should come first?",
-                "options": [
-                  "Identify the problem the app should solve and who will use it",
-                  "Publish the app straight away",
-                  "Buy a new phone",
-                  "Choose the colour of the app icon"
-                ],
-                "answer": 0,
-                "feedback": "First identify the problem and the people who will use the app."
+                "prompt": "Imagine you want to create an application for your school. What would the application do, and what problem would it solve?",
+                "type": "reflection"
               }
             ]
           }

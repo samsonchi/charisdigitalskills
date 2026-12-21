@@ -180,3 +180,16 @@ body:has(.learning-hub) { margin: 0; }
   .hub-menu { display: none; }
   .hub-menu.is-open { display: block; padding-bottom: .35rem; }
 }
+
+.hub-written-answer { display: grid; gap: .35rem; padding: .5rem; }
+.hub-written-answer textarea {
+  width: 100%;
+  resize: vertical;
+  padding: .65rem;
+  border: 1px solid #8290aa;
+  border-radius: .45rem;
+  color: inherit;
+  font: inherit;
+}
+.hub-button.hub-whatsapp { background: #08634b; color: white; border-color: #08634b; }
+.hub-button.hub-whatsapp:hover { background: #064b39; }

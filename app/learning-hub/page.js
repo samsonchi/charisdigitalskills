@@ -2,14 +2,13 @@ import courses from './courses.json';
 import Assessment from './assessment';
 import PracticalActivity from './practical-activity';
 import Dashboard from './dashboard';
+import { communityUrl } from './community';
 import './hub.css';
 
 export const metadata = {
   title: 'Charis Digital Experts Learning Hub',
   description: 'Study topic-by-topic lessons, practise digital skills and take assessments with instant feedback.',
 };
-
-const communityUrl = 'https://chat.whatsapp.com/DJXhLhiqPSe0dHIg5471eN?s=cl&p=a&iam=2';
 
 function LessonBlock({ lines }) {
   if (lines.every(line => line.startsWith('- '))) {
@@ -93,7 +92,7 @@ export default function LearningHub() {
       );
       panels[assessment] = (
         <TopicView course={course} topic={topic} index={index}>
-          <Assessment id={`${assessment}-form`} rounds={topic.rounds} />
+          <Assessment id={`${assessment}-form`} rounds={topic.rounds} topicTitle={topic.title} />
         </TopicView>
       );
     });
